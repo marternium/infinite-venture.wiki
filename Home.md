@@ -3,5 +3,3 @@ Infinite Ventures es un juego incremental de gestión empresarial donde el jugad
 El jugador deberá invertir capital, adquirir negocios, contratar gestores, mejorar la producción y alcanzar objetivos empresariales para desbloquear nuevas etapas de expansión.
 
 El universo del juego combina humor absurdo, sátira corporativa, tecnología steampunk y ciencia ficción.
-
-GDD 1.0
